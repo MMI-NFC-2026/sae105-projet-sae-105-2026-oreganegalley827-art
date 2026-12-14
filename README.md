@@ -1,7 +1,7 @@
 # Projet individuel — Futur antérieur
 
-- **Nom** :
-- **Groupe** :
+- **Nom** : GALLEY
+- **Groupe** : Orégane
 - **URL du site** :
 - **URL du dépôt** :
 - **URL Figma** :
